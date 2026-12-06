@@ -45,3 +45,7 @@ You can also run it manually from the `BookStoreApp` folder:
 dotnet restore
 dotnet run
 ```
+
+## Hosted project page
+
+[Open the Book Store project page](https://mohamedattamohamed.github.io/Book-Store/)

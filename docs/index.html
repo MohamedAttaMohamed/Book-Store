@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Store System</title>
+  <style>
+    :root { --blue:#2563eb; --dark:#0f172a; --light:#f8fafc; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Segoe UI,Arial,sans-serif; background:var(--light); color:var(--dark); }
+    .hero { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; padding:40px 20px; background:linear-gradient(135deg,#eff6ff,#ffffff); }
+    .card { max-width:720px; }
+    h1 { margin:0 0 12px; font-size:48px; }
+    p { margin:0 auto 28px; max-width:600px; color:#475569; font-size:18px; line-height:1.6; }
+    .actions { display:flex; justify-content:center; gap:12px; flex-wrap:wrap; }
+    .button { display:inline-block; padding:14px 22px; border-radius:10px; text-decoration:none; font-weight:700; }
+    .primary { background:var(--blue); color:white; }
+    .secondary { background:white; color:var(--blue); border:1px solid #bfdbfe; }
+    .features { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; margin-top:32px; text-align:left; }
+    .feature { background:white; padding:14px; border-radius:10px; border:1px solid #e2e8f0; }
+    @media(max-width:600px){ h1{font-size:36px}.features{grid-template-columns:1fr} }
+  </style>
+</head>
+<body>
+  <main class="hero">
+    <section class="card">
+      <h1>Book Store System</h1>
+      <p>A C# Windows desktop application for inventory, customers, sales, receipts, and reports using SQLite.</p>
+      <div class="actions">
+        <a class="button primary" href="https://github.com/MohamedAttaMohamed/Book-Store/archive/refs/heads/main.zip">Download Project</a>
+        <a class="button secondary" href="https://github.com/MohamedAttaMohamed/Book-Store">View on GitHub</a>
+      </div>
+      <div class="features">
+        <div class="feature">Book and inventory management</div>
+        <div class="feature">Customer management</div>
+        <div class="feature">Sales checkout and receipts</div>
+        <div class="feature">Sales and low-stock reports</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
