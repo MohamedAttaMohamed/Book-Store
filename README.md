@@ -52,3 +52,5 @@ dotnet run
 - [Test Cases](docs/TEST_CASES.md)
 - [Technical Documentation](docs/TECHNICAL_DOCUMENTATION.md)
 - [Test Plan](docs/TEST_PLAN.md)
+- [Class Diagram](docs/CLASS_DIAGRAM.md)
+- [ERD](docs/ERD.md)
