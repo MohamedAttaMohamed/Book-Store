@@ -33,9 +33,13 @@ The optional SQLite schema file is:
 Database/sqlite_schema.sql
 ```
 
-## Run the application
+## Launch the application
 
-From the `BookStoreApp` folder:
+Download or clone the project, then double-click:
+
+[Launch-BookStore.bat](Launch-BookStore.bat)
+
+You can also run it manually from the `BookStoreApp` folder:
 
 ```powershell
 dotnet restore
