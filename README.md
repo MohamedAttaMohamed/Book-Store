@@ -51,3 +51,4 @@ dotnet run
 - [User Guide](docs/USER_GUIDE.md)
 - [Test Cases](docs/TEST_CASES.md)
 - [Technical Documentation](docs/TECHNICAL_DOCUMENTATION.md)
+- [Test Plan](docs/TEST_PLAN.md)
