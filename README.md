@@ -45,3 +45,9 @@ You can also run it manually from the `BookStoreApp` folder:
 dotnet restore
 dotnet run
 ```
+
+## Documentation
+
+- [User Guide](docs/USER_GUIDE.md)
+- [Test Cases](docs/TEST_CASES.md)
+- [Technical Documentation](docs/TECHNICAL_DOCUMENTATION.md)
